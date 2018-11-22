@@ -6,3 +6,7 @@ You will need for this object 4 main components:
 * a pulsesensor ([https://pulsesensor.com/products/pulse-sensor-amped](https://pulsesensor.com/products/pulse-sensor-amped))  
 * a NodeMcu Esp8266 ([http://www.nodemcu.com/index_en.html](http://www.nodemcu.com/index_en.html))
 
+Library used: 
+
+* Wire library (#include <Wire.h>) to use I2C with the Arduino
+* MPU6050 library (#include<MPU6050.h>) for the accelerometer
