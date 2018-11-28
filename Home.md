@@ -10,3 +10,8 @@ Library used:
 
 * Wire library (#include <Wire.h>) to use I2C with the Arduino
 * MPU6050 library (#include<MPU6050.h>) for the accelerometer
+
+for the app 
+
+* Volley : To make HTTP requests and receive JSON format Object
+* (Unofficial) ThingSpeakAndroid by Macro Yau : To make charts using ThingSpeak data
